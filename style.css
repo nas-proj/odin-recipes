@@ -1,12 +1,12 @@
 .title {
-  background: orange;
-  font-color: black;
+  background: black;
+  font-color: orange;
   margin: 15px;
   padding: 15px:
 }
 
 .div {
-  background: #e3f4ff;
-  padding: 16px 8px;
-  margin: 8px;
+  background: blue;
+  padding: 15px;
+  margin: 15px;
 }
