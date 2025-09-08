@@ -3,10 +3,12 @@
   color: orange;
   margin: 15px;
   padding: 15px:
+  font-family: "Courier New";
 }
 
 .card {
   background: blue;
   padding: 15px;
   margin: 15px;
+  font-family: "Brush Script MT";
 }
